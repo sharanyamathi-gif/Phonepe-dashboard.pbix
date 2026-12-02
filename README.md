@@ -35,11 +35,6 @@ formatting and report-page tooltips.
 
 # Tutorial credit and dataset reference
 
-I created this dashboard by following the tutorials linked below.
-The tutorials guided the dashboard development and provide the
-reference for the project dataset.
-
+Built as a learning project following
 - [Tutorial — Part 1](https://youtu.be/YMBw-zJgwdU)
 
-This is a tutorial-based learning project completed for my
-data analyst portfolio.
